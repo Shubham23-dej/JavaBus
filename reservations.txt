@@ -1,0 +1,15 @@
+
+Passenger Name: Shubbham
+Age: 20
+Transport Type: Bus
+Transport ID: B1001
+Route: Jorpati -> Sankhu
+Total Price: 75.0
+--------------------------------
+Passenger Name: Rabin
+Age: 19
+Transport Type: Bus
+Transport ID: B1001
+Route: Jorpati -> Sankhu
+Ticket Price: 500.0
+--------------------------------
