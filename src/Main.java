@@ -1,12 +1,11 @@
 import java.io.*;
 import java.util.Scanner;
 
-/* ================= INTERFACE ================= */
+
 interface Reservable {
     void reserveTicket() throws Exception;
 }
 
-/* ================= ABSTRACT CLASS ================= */
 abstract class Transport {
 
     private static int idCounter = 1000;   // auto ID counter
@@ -41,7 +40,7 @@ abstract class Transport {
     public abstract String getType();
 }
 
-/* ================= BUS CLASS ================= */
+
 class Bus extends Transport {
 
     public Bus(String source, String destination) {
@@ -59,7 +58,7 @@ class Bus extends Transport {
     }
 }
 
-/* ================= TRAIN CLASS ================= */
+
 class Train extends Transport {
 
     public Train(String source, String destination) {
@@ -77,7 +76,7 @@ class Train extends Transport {
     }
 }
 
-/* ================= PASSENGER CLASS ================= */
+
 class Passenger {
 
     private String name;
@@ -97,7 +96,6 @@ class Passenger {
     }
 }
 
-/* ================= RESERVATION CLASS ================= */
 class TicketReservation implements Reservable, Runnable {
 
     private Passenger passenger;
@@ -149,7 +147,6 @@ class TicketReservation implements Reservable, Runnable {
     }
 }
 
-/* ================= MAIN CLASS ================= */
 public class Main {
 
     public static void main(String[] args) {
